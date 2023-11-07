@@ -1,5 +1,3 @@
-# Output Files
-
 ### Facets Data File
 
 For a typical `LDPMgeo000-data-facets.dat` file:
