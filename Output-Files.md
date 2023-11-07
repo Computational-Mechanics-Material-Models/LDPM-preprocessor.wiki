@@ -34,29 +34,6 @@ For a typical `LDPMgeo000-data-faceFacets.dat` file:
 // Note: All indices are zero-indexed
 ```
 
-```
-// ================================================================================
-// CHRONO WORKBENCH - github.com/Concrete-Chrono-Development/chrono-preprocessor
-//
-// Copyright (c) 2023 
-// All rights reserved. 
-//
-// Use of the code that generated this file is governed by a BSD-style license that
-// can be found in the LICENSE file at the top level of the distribution and at
-// github.com/Concrete-Chrono-Development/chrono-preprocessor/blob/main/LICENSE
-//
-// ================================================================================
-// Face Facet Data File
-// ================================================================================
-//
-// Data Structure:
-// n x1 y1 z1 x2 y2 z2 x3 y3 z3
-// One line per face facet, first number is the tet node index
-// Note: All indices are zero-indexed
-//
-// ================================================================================
-```
-
 * **n:** Tet node index (_int_)
 * **x1:** X Coordinate for vertex 1 (_float_)
 * **y1:** Y Coordinate for vertex 1 (_float_)
