@@ -10,6 +10,10 @@ Select below instructions for installation and setup on your local desktop.&#x20
 > #### :computer: [Linux Desktop Deployment](wiki/usage-instructions/installation-and-setup-Linux.md)
 > #### :computer: [Northwestern Quest HPC Setup](wiki/usage-instructions/Setup-and-Usage-Quest.md)
 
+## Code Structure
+
+Details on the code structure are available by selecting the appropriate tab at the right.
+
 ## Output
 
 Page for details on output files: [Output Files](https://github.com/Concrete-Chrono-Development/chrono-preprocessor/wiki/Output-Files)
@@ -29,10 +33,6 @@ All found issues and bugs should be directed to the Issues at the top of the Rep
 ## License
 
 The Chrono Preprocessor workbench application is licensed free and open source under the [BSD 3-Clause “New” or “Revised” License](https://choosealicense.com/licenses/bsd-3-clause/). One reason for Project Chrono's popularity is that its users are granted the freedom to modify and redistribute the software and have a right of continued free use, within the terms of the BSD license.
-
-## Acknowledgements
-
-This research was supported in part through the computational resources and staff contributions provided for the Quest high performance computing facility at Northwestern University which is jointly supported by the Office of the Provost, the Office for Research, and Northwestern University Information Technology.
 
 ## Citing this Work
 
