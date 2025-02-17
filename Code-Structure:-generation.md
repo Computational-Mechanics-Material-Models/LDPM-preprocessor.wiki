@@ -2,6 +2,10 @@
 
 The `generation` directory contains various scripts used by the Chrono Workbench for generating and calculating properties of meshes and other model components. These files are essential for processing and handling data required for simulations and model generation.
 
+## `input/calc_parVolume.py`
+
+This module contains a function to calculate the total volume of particles in a mixture and related values. It includes methods for calculating volume fractions, cumulative distribution functions, and other related parameters.
+
 ## `calc_sieveCurve.py`
 
 This module contains a function to shift the total sieve curve to a coarse sieve curve. It calculates the new sieve curve diameter and percent passing data based on the minimum and maximum particle sizes.
