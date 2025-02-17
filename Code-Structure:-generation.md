@@ -2,7 +2,7 @@
 
 The `generation` directory contains various scripts used by the Chrono Workbench for generating and calculating properties of meshes and other model components. These files are essential for processing and handling data required for simulations and model generation.
 
-## `generation/calc_sieveCurve.py`
+## `calc_sieveCurve.py`
 
 This module contains a function to shift the total sieve curve to a coarse sieve curve. It calculates the new sieve curve diameter and percent passing data based on the minimum and maximum particle sizes.
 
@@ -21,7 +21,7 @@ This module contains a function to shift the total sieve curve to a coarse sieve
   - `w_min`: Minimum weight of particles
   - `w_max`: Maximum weight of particles
 
-## `generation/calc_LDPMCSL_surfMeshSize.py`
+## `calc_LDPMCSL_surfMeshSize.py`
 
 This module contains a function to calculate the maximum edge length of a triangular mesh defined by its vertices and faces.
 
@@ -34,7 +34,7 @@ This module contains a function to calculate the maximum edge length of a triang
 - **Outputs:**
   - `maxEdgeLength`: Scalar of the longest edge length in the mesh
 
-## `generation/calc_LDPMCSL_surfMeshExtents.py`
+## `calc_LDPMCSL_surfMeshExtents.py`
 
 This module contains a function to determine the maximum and minimum extents of a bounding box surrounding the input mesh vertices.
 
@@ -47,7 +47,7 @@ This module contains a function to determine the maximum and minimum extents of 
   - `minExtent`: Coordinate of minimum bounding box corner
   - `maxExtent`: Coordinate of maximum bounding box corner
 
-## `generation/calc_LDPMCSL_meshVolume.py`
+## `calc_LDPMCSL_meshVolume.py`
 
 This module contains a function to calculate the volume of a mesh composed of tetrahedrons.
 
