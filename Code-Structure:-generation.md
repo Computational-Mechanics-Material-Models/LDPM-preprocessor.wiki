@@ -10,8 +10,6 @@ This module contains a function to calculate the total volume of particles in a 
 
 This module contains a function to shift the total sieve curve to a coarse sieve curve. It calculates the new sieve curve diameter and percent passing data based on the minimum and maximum particle sizes.
 
-### Function: `calc_sieveCurve`
-
 - **Inputs:**
   - `minPar`: Minimum particle size
   - `maxPar`: Maximum particle size
@@ -29,8 +27,6 @@ This module contains a function to shift the total sieve curve to a coarse sieve
 
 This module contains a function to calculate the maximum edge length of a triangular mesh defined by its vertices and faces.
 
-### Function: `calc_LDPMCSL_surfMeshSize`
-
 - **Inputs:**
   - `vertices`: (x, y, z) coordinates of each vertex
   - `faces`: (v1, v2, v3) vertex indices for each triangle node
@@ -41,8 +37,6 @@ This module contains a function to calculate the maximum edge length of a triang
 ## `calc_LDPMCSL_surfMeshExtents.py`
 
 This module contains a function to determine the maximum and minimum extents of a bounding box surrounding the input mesh vertices.
-
-### Function: `calc_LDPMCSL_surfMeshExtents`
 
 - **Inputs:**
   - `vertices`: (x, y, z) coordinates of each vertex
@@ -55,7 +49,6 @@ This module contains a function to determine the maximum and minimum extents of 
 
 This module contains a function to calculate the volume of a mesh composed of tetrahedrons.
 
-### Function: `calc_LDPMCSL_meshVolume`
 
 - **Inputs:**
   - `vertices`: An array of vertex coordinates for the mesh
