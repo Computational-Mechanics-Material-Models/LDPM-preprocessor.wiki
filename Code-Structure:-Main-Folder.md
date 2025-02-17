@@ -10,30 +10,30 @@ This script is responsible for initializing the GUI elements when the workbench 
 
 This file contains version information for the `chronoWorkbench` module. It includes metadata about the development and authorship, and defines the `__version__` variable.
 
-## `generation'
+## `generation`
 
 This folder contains all of the scripts which generate or calculate data.
 
-## `gui'
+## `gui`
 
 This folder contains all of the graphics scripts and graphics resources.
 
-## `input'
+## `input`
 
 This folder contains all of the scripts which read files and produce inputs.
 
-## `modules'
+## `modules`
 
 This folder contains the files for each of the modules used by the workbench.
 
-## `output'
+## `output`
 
 This folder contains all of the scripts which produce outputs.
 
-## `tetgen'
+## `tetgen`
 
 This folder contains the source code and executables for Tetgen.
 
-## `util'
+## `util`
 
 This folder contains the utility-style scripts used by the workbench.
