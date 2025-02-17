@@ -6,9 +6,7 @@ This is a GitLab repository for the development and implementation of a preproce
 
 Select below instructions for installation and setup on your local desktop.&#x20;
 
-> #### :computer: [Windows Desktop Deployment](wiki/usage-instructions/installation-and-setup-1.md)
-> #### :computer: [Linux Desktop Deployment](wiki/usage-instructions/installation-and-setup-Linux.md)
-> #### :computer: [Northwestern Quest HPC Setup](wiki/usage-instructions/Setup-and-Usage-Quest.md)
+> #### [Installation Instructions](https://github.com/Concrete-Chrono-Development/chrono-preprocessor/wiki/Installation)
 
 ## Code Structure
 
