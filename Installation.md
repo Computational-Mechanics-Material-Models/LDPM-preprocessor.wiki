@@ -38,6 +38,8 @@ We recommend pulling the GitHub directly into the FreeCAD workbench directory. O
 
 </details>
 
+![alt](https://raw.githubusercontent.com/Computational-Mechanics-Material-Models/LDPM-preprocessor/refs/heads/main/.gitbook/assets/clone.png)
+
 <figure><img src="../../.gitbook/assets/clone.png" alt=""><figcaption></figcaption></figure>
 
 <details>
