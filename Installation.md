@@ -32,12 +32,8 @@ We recommend pulling the GitHub directly into the FreeCAD workbench directory. O
 
 * Open Sourcetree
 * Select **File** > **Clone / New...**
-* Select "**Remote**" and "**Add an account...**"
-* For "Hosting Service" select "**GitHub**". For "Authentication" select "**OAuth**"
-* Click on "**Refresh OAuth Token**" and login to GitHub and allow Sourcetree in the browser window that opens
-* Click **Ok** in Sourcetree. Then "**chrono-preprocessor**" should populate on the right side of the window. If it doesn't, you may need to click refresh.
-* Select "**chrono-preprocessor**" and click "**Clone**"
-* When filling out the clone window, it should look like the image below (be sure you are naming it chronoConcrete), and with the appropriate username filled out instead of "**\<usr>**"
+* Paste the GitHub repo address in the **Source Path / URL** box (use this address: https://github.com/Computational-Mechanics-Material-Models/LDPM-preprocessor.git)
+* Then when filling out the rest of the clone window, the other boxes should look like the image below (be sure you are naming it chronoConcrete), and with the appropriate username filled out instead of "**\<usr>**"
 * Click "**Clone**"
 
 </details>
