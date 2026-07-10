@@ -33,7 +33,7 @@ We recommend pulling the GitHub directly into the FreeCAD workbench directory. O
 * Open Sourcetree
 * Select **File** > **Clone / New...**
 * Paste the GitHub repo address in the **Source Path / URL** box (use this address: https://github.com/Computational-Mechanics-Material-Models/LDPM-preprocessor.git)
-* Then when filling out the rest of the clone window, the other boxes should look like the image below (be sure you are naming it chronoConcrete), and with the appropriate username filled out instead of "**\<usr>**". _NOTE: If you are using FreeCAD version 1.1.X; you will need to set your Clone location to C:\Users\<usr>\AppData\Roaming\FreeCAD\v1-1\Mod instead of what is shown in the image below._
+* Then when filling out the rest of the clone window, the other boxes should look like the image below (be sure you are naming it chronoConcrete), and with the appropriate username filled out instead of "**\<usr>**". _NOTE: If you are using FreeCAD version 1.1.X; you will need to set your Clone location to C:\Users\ <usr>\AppData\Roaming\FreeCAD\v1-1\Mod instead of what is shown in the image below._
 * Click "**Clone**"
 
 </details>
