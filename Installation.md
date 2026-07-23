@@ -36,6 +36,13 @@ We recommend pulling the GitHub directly into the FreeCAD workbench directory. O
 * Then, when filling out the rest of the clone window, the other boxes should look like the image below (be sure you are naming it chronoConcrete), and with the appropriate username filled out instead of "**\<usr>**". _NOTE: If you are using FreeCAD version 1.1.X, you will need to set your Clone location to C:\Users\usr\AppData\Roaming\FreeCAD\v1-1\Mod instead of what is shown in the image below._
 * Click "**Clone**"
 
+Mod path by FreeCAD version (Windows)
+
+| FreeCAD version | Mod path |
+|-----------------|----------|
+| 1.1 | `%APPDATA%\FreeCAD\v1-1\Mod\` |
+| 0.21 to 1.0 | `%APPDATA%\FreeCAD\Mod\` |
+
 Clone or install folder as:
 
 ```text
@@ -44,13 +51,11 @@ chronoConcrete
 
 Example:
 
-```text
 ...\Mod\chronoConcrete\ 
 
 After cloning
 
 ...\Mod\chronoConcrete\freecad\ldpmWorkbench\...
-```
 
 Do **not** keep an older `chronoWorkbench` folder alongside it. Manually remove or rename the old one so FreeCAD does not keep loading outdated code.
 
@@ -62,12 +67,6 @@ Do **not** keep an older `chronoWorkbench` folder alongside it. Manually remove 
 
 <details>
 
-## Mod path by FreeCAD version (Windows)
-
-| FreeCAD version | Mod path |
-|-----------------|----------|
-| 1.1 | `%APPDATA%\FreeCAD\v1-1\Mod\` |
-| 0.21 to 1.0 | `%APPDATA%\FreeCAD\Mod\` |
 
 
 <summary>Step 4: Test Installation</summary>
